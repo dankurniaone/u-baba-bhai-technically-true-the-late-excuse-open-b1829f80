@@ -1,18 +1,18 @@
 import os
 
-LINE = (
-    "Sorry I'm late. I arrived at 8:58, at the wrong building, "
-    "and their receptionist had already printed my visitor badge."
+TEXT = (
+    "Sorry I'm late. I took the shortcut I bragged about on Friday. "
+    "It is shorter. It ends at a fence I now know personally."
 )
 
 
 def main():
-    assert 1 <= len(LINE) <= 180
-    assert "\n" not in LINE and "  " not in LINE
+    assert 1 <= len(TEXT) <= 180, len(TEXT)
+    assert "\n" not in TEXT and "  " not in TEXT
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE)
+        f.write(TEXT)
 
 
 if __name__ == "__main__":
