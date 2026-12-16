@@ -1,13 +1,13 @@
 import os
 
 TEXT = (
-    "Sorry I'm late. I took the shortcut I bragged about on Friday. "
-    "It is shorter. It ends at a fence I now know personally."
+    "Reception logged me in at 8:56, gave me visitor badge 47, "
+    "then made me wait 14 minutes for an escort to my own desk."
 )
 
 
 def main():
-    assert 1 <= len(TEXT) <= 180, len(TEXT)
+    assert 1 <= len(TEXT) <= 180
     assert "\n" not in TEXT and "  " not in TEXT
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
